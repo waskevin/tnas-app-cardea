@@ -1,0 +1,9 @@
+services:
+  cardea:
+    image: 
+hectorm/cardea
+:
+v1
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai

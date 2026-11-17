@@ -1,0 +1,13 @@
+{
+  "name": "Cardea",
+  "source": "https://github.com/hectorm/cardea",
+  "docker_image": "hectorm/cardea:v1",
+  "version": "v1",
+  "repository": "https://github.com/waskevin/tnas-app-cardea",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Cardea container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
