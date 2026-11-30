@@ -45,7 +45,6 @@ docker run -d --name cardea --restart unless-stopped -e TZ=Asia/Shanghai hectorm
 - 上游：https://github.com/hectorm/cardea
 - 镜像：https://hub.docker.com/r/hectorm/cardea
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
